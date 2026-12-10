@@ -1,0 +1,22 @@
+// 自寫譜面：#SCROLL、#BPMCHANGE（含小節中途）、#MEASURE 對時間與音符狀態的影響。
+TITLE:Scroll Measure Sample
+BPM:120
+WAVE:scroll_measure.ogg
+
+COURSE:Oni
+LEVEL:4
+#START
+1111,
+#SCROLL 2.5
+1111,
+#BPMCHANGE 240
+1111,
+#MEASURE 3/4
+111,
+#MEASURE 4/4
+#BPMCHANGE 60
+11,
+11
+#BPMCHANGE 120
+11,
+#END

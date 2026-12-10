@@ -1,0 +1,24 @@
+// 自寫譜面：分歧裡的氣球，每條路線有自己的打數清單（BALLOONNOR／EXP／MAS）；E 路線多一顆氣球。
+TITLE:Balloon Fork Sample
+BPM:120
+WAVE:branch_balloon.ogg
+
+COURSE:Oni
+LEVEL:5
+BALLOONNOR:3
+BALLOONEXP:4,6
+BALLOONMAS:9
+#START
+1111,
+1111,
+#BRANCHSTART p,50,90
+#N
+7080,
+#E
+7080,
+7080,
+#M
+7080,
+#BRANCHEND
+1111,
+#END

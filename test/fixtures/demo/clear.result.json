@@ -1,0 +1,21 @@
+{
+	"bad": 12,
+	"balloon_col": -1,
+	"best_diff": 0,
+	"best_shown": false,
+	"course": "oni",
+	"crown": "clear",
+	"gauge": 89.88,
+	"good": 50,
+	"kind": "formal",
+	"level": 4,
+	"max_combo": 35,
+	"norma": 80.0,
+	"ok": 22,
+	"rank": 3,
+	"result": "clear",
+	"roll_hits": 23,
+	"score": 728200,
+	"subtitle": "Demo",
+	"title": "Ice Cream Truck"
+}

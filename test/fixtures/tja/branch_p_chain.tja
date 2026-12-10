@@ -1,0 +1,35 @@
+// 自寫譜面：Normal 有兩個連續的 p 分歧（第二個前有 #SECTION、尾端有 #BRANCHEND），Oni 沒有分歧。
+TITLE:Twin Fork Sample
+BPM:120
+WAVE:branch_p_chain.ogg
+
+COURSE:Normal
+LEVEL:3
+#START
+1111,
+#BRANCHSTART p,60,90
+#N
+1010,
+#E
+1212,
+#M
+1111,
+1111,
+#SECTION
+#BRANCHSTART p,70,100
+#N
+2,
+#E
+22,
+#M
+2222,
+#BRANCHEND
+1111,
+#END
+
+COURSE:Oni
+LEVEL:5
+#START
+1212,
+1212,
+#END

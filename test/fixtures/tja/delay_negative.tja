@@ -1,0 +1,15 @@
+// 自寫譜面：負的 #DELAY 讓第 2 小節（索引 1）的起點比第 1 小節還早，之後 #DELAY 3 補回。
+TITLE:Negative Delay Sample
+BPM:120
+WAVE:delay_negative.ogg
+
+COURSE:Oni
+LEVEL:4
+#START
+1111,
+#DELAY -3
+1111,
+#DELAY 3
+1111,
+1111,
+#END

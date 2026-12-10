@@ -1,0 +1,18 @@
+// 自寫譜面：r 分歧（連打數決定），沒有 #BRANCHEND；三條路線各寫 1 小節。
+TITLE:Roll Fork Sample
+BPM:120
+WAVE:branch_r_no_end.ogg
+
+COURSE:Oni
+LEVEL:5
+#START
+5000,
+0008,
+#BRANCHSTART r,3,6
+#N
+1,
+#E
+22,
+#M
+3333,
+#END

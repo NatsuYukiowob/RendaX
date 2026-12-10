@@ -1,0 +1,7 @@
+.godot/
+build/
+*.keystore
+*.jks
+export_credentials.cfg
+__pycache__/
+tools/local.env

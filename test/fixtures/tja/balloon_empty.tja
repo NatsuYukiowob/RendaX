@@ -1,0 +1,14 @@
+// 自寫譜面：BALLOON: 清單是空的，氣球音符取 0 打。
+TITLE:Empty Balloon Sample
+BPM:120
+WAVE:balloon_empty.ogg
+
+COURSE:Oni
+LEVEL:4
+BALLOON:
+#START
+7008,
+1111,
+1111,
+1111,
+#END

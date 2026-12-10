@@ -1,0 +1,17 @@
+// 自寫譜面：氣球清單跨多個氣球音符、黃條、くす玉(9)接續。
+TITLE:Balloon Roll Sample
+BPM:120
+WAVE:balloon_roll.ogg
+
+COURSE:Oni
+LEVEL:5
+BALLOON:5,8,12,20
+#START
+7008,
+5008,
+70008000,
+7008,
+6008,
+9090,
+8000,
+#END

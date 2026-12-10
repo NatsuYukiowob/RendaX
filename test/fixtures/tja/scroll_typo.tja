@@ -1,0 +1,14 @@
+// 自寫譜面：拼錯的 #SCROL 只產生 warning，不影響其餘內容。
+TITLE:Scroll Typo Sample
+BPM:120
+WAVE:scroll_typo.ogg
+
+COURSE:Oni
+LEVEL:4
+#START
+1111,
+#SCROL 3
+1111,
+1111,
+1111,
+#END

@@ -1,0 +1,23 @@
+// 自寫譜面：STYLE:Double 的 Oni 是 P1/P2 兩段，應整個略過；Hard 是一般單人譜。
+TITLE:Double Sample
+BPM:120
+WAVE:double.ogg
+
+COURSE:Oni
+LEVEL:8
+STYLE:Double
+#START P1
+1111,
+1111,
+#END
+#START P2
+2222,
+2222,
+#END
+
+COURSE:Hard
+LEVEL:6
+#START
+1212,
+2121,
+#END

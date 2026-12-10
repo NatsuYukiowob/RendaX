@@ -1,0 +1,20 @@
+// 自寫譜面：一局流程用。分歧前兩小節（第 0 小節計入準確率、第 1 小節是結算點），三條路線各 4 顆，之後共通 4 顆。
+TITLE:Play Fork Sample
+BPM:120
+WAVE:branch_play.ogg
+
+COURSE:Oni
+LEVEL:9
+#START
+1111,
+1212,
+#BRANCHSTART p,50,90
+#N
+2222,
+#E
+1111,
+#M
+1122,
+#BRANCHEND
+1111,
+#END
